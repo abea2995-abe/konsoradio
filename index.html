@@ -44,7 +44,7 @@
       <nav id="mainNav" class="nav-links" aria-label="ዋና ሜኑ">
         <a href="#home">መነሻ</a>
         <a href="#live">ቀጥታ ስርጭት</a>
-        <a href="#programs">ፕሮግራሞች</a>
+        <a href="#breaking-news">ዜናዎች</a>
         <a href="#podcasts">ፖድካስት</a>
         <a href="#about">ስለእኛ</a>
       </nav>
@@ -53,48 +53,23 @@
 
   <!-- Hero Section: Featured News (65%) + On Air Now (35%) -->
   <section class="hero-section" id="home">
-    <div class="container hero-grid">
+    <div class="container hero-grid hero-grid-featured">
       <!-- Featured News -->
       <article class="hero-news">
-        <img src="konso.jpg" alt="Konso Radio Broadcasting studio logo" width="640" height="640">
+        <img src="assets/konso.jpg" alt="Konso Radio Broadcasting studio logo" width="640" height="640">
         <div class="hero-overlay">
           <span class="badge breaking" data-i18n="badgeBreaking">ኮሬብ</span>
           <h2 data-i18n="heroNewsTitle">እንኳን ወደ Konso Radio Broadcasting በሰላም መጡ!</h2>
           <p data-i18n="heroNewsDesc">ይህ ድረ-ገጽ በኮንሶ ዙሪያ የሚገኙ ወቅታዊ ዜናዎችን፣ የአስተዳደር እና የልማት ሪፖርቶችን፣ ማህበረሰብ ተኮር ዘገባዎችን እንዲሁም የኮንሶን ድንቅ ባህል፣ ታሪክ እና መልክዓምድር የሚያስተዋውቁ ይዘቶችን በጥራት የሚያቀርብ የዲጂታል ሚዲያ መድረክ ነው። ወቅታዊ መረጃዎች በፍጥነት እንዲደርስዎ follow በማድረግ ቤተሰብ ይሁኑ!</p>
-          <a href="#news" class="btn btn-primary" data-i18n="readMore">ዜናዎች <i class="fa-solid fa-arrow-left"></i></a>
+          
         </div>
       </article>
 
-      <!-- On Air Now Card -->
-      <aside class="on-air-card" id="live">
-        <div class="on-air-header">
-          <span class="live-dot"></span>
-          <span data-i18n="onAirNow">አሁን በስርጭት ላይ</span>
-        </div>
-        <div class="presenter-info">
-            <img src="presenter.jpg" alt="Konso Radio Presenter" width="76" height="76">
-          <div>
-            <h3 id="currentShowTitle">ቀጥታ ስርጭት </h3>
-            <p class="presenter-name"><i class="fa-solid fa-microphone"></i> አቅራቢ፦ አማሮ አርሳባ</p>
-            <p class="show-time"><i class="fa-regular fa-clock"></i> 02:00 - 04:00 (ጠዋት)</p>
-          </div>
-        </div>
-
-        <button class="hero-play-btn" id="heroPlayBtn" type="button">
-          <i class="fa-solid fa-play"></i>
-          <span data-i18n="listenLive">ቀጥታ ስርጭት ያዳምጡ</span>
-        </button>
-
-        <div class="up-next">
-          <small data-i18n="upNext">ቀጥሎ የሚመጣው፦</small>
-          <p><strong>04:00 - 06:00</strong> | የኮንሶ ባህልና ሙዚቃ</p>
-        </div>
-      </aside>
     </div>
   </section>
 
   <!-- Latest News Grid -->
-  <section class="section news-section" id="news">
+  <section class="section news-section" id="breaking-news">
     <div class="container">
       <div class="section-header">
         <h2 data-i18n="latestNewsTitle">ትኩስ ዜናዎች</h2>
@@ -104,7 +79,7 @@
       <div class="news-grid">
         <article class="news-card">
             <div class="news-img">
-                <img src="agriculture.jpg" alt="የኮንሶ ግብርና እና እርሻ">
+                <img src="assets/agriculture.jpg" alt="የኮንሶ ግብርና እና እርሻ">
                 <span class="tag tag-gold">ግብርና</span>
               </div>
           <div class="news-body">
@@ -126,7 +101,7 @@
 
         <article class="news-card">
             <div class="news-img">
-                <img src="culture.jpg" alt="የኮንሶ ባህልና ቱርዝም">
+                <img src="assets/culture.jpg" alt="የኮንሶ ባህልና ቱርዝም">
                 <span class="tag tag-gold">ባህልና ቱርዝም</span>
               </div>
           <div class="news-body">
@@ -144,7 +119,7 @@
 
         <article class="news-card">
             <div class="news-img">
-                <img src="sports.jpg" alt="የኮንሶ ዞን የወጣቶች እግር ኳስ ውድድር">
+                <img src="assets/sports.jpg" alt="የኮንሶ ዞን የወጣቶች እግር ኳስ ውድድር">
                 <span class="tag tag-earth">ስፖርት</span>
               </div>
           <div class="news-body">
@@ -161,36 +136,33 @@
     </div>
   </section>
 
-  <!-- Today's Schedule -->
-  <section class="section schedule-section" id="programs">
+  <section class="section live-section" id="live">
     <div class="container">
       <div class="section-header">
-        <h2 data-i18n="todaySchedule">የዛሬ የፕሮግራም መርሐ-ግብር</h2>
-        <a href="#" class="view-all" data-i18n="fullSchedule">ሙሉ ሳምንታዊ መርሐ-ግብር</a>
+        <h2>ቀጥታ ስርጭት</h2>
       </div>
-
-      <div class="schedule-grid">
-        <div class="schedule-item">
-          <span class="time">01:00 - 02:00</span>
-          <h4>የጠዋት ዜና እና ጋዜጣ ዳሰሳ</h4>
-          <p>በኮንስኛ እና በአማርኛ</p>
+      <aside class="on-air-card">
+        <div class="on-air-header">
+          <span class="live-dot"></span>
+          <span data-i18n="onAirNow">አሁን በስርጭት ላይ</span>
         </div>
-        <div class="schedule-item active-show">
-          <span class="time">02:00 - 04:00 • LIVE</span>
-          <h4>ቀጥታ ስርጭት</h4>
-          <p>አቅራቢ፦  አማሮ አርሳባ</p>
+        <div class="presenter-info">
+          <img src="assets/presenter.jpg" alt="Konso Radio Presenter" width="76" height="76">
+          <div>
+            <h3 id="currentShowTitle">ቀጥታ ስርጭት </h3>
+            <p class="presenter-name"><i class="fa-solid fa-microphone"></i> አቅራቢ፦ አማሮ አርሳባ</p>
+            <p class="show-time"><i class="fa-regular fa-clock"></i> 02:00 - 04:00 (ጠዋት)</p>
+          </div>
         </div>
-        <div class="schedule-item">
-          <span class="time">04:00 - 06:00</span>
-          <h4>የኮንሶ ባህልና ሙዚቃ</h4>
-          <p>ባህላዊ ዜማዎች እና ታሪክ</p>
+        <button class="hero-play-btn" id="heroPlayBtn" type="button">
+          <i class="fa-solid fa-play"></i>
+          <span data-i18n="listenLive">ቀጥታ ስርጭት ይመልከቱ</span>
+        </button>
+        <div class="up-next">
+          <small data-i18n="upNext">ቀጥሎ የሚመጣው፦</small>
+          <p><strong>04:00 - 06:00</strong> | የኮንሶ ባህልና ሙዚቃ</p>
         </div>
-        <div class="schedule-item">
-          <span class="time">06:00 - 08:00</span>
-          <h4>የምሳ ሰዓት ዜና እና ስፖርት</h4>
-          <p>ሀገራዊና ዓለም አቀፋዊ መረጃዎች</p>
-        </div>
-      </div>
+      </aside>
     </div>
   </section>
 
@@ -198,7 +170,7 @@
   <section class="section podcast-section" id="podcasts">
     <div class="container">
       <div class="section-header">
-        <h2 data-i18n="podcastsTitle">ያለፉ ፕሮግራሞች (ፖድካስት)</h2>
+        <h2 data-i18n="podcastsTitle">ፕሮግራሞች (ፖድካስት)</h2>
       </div>
 
       <div class="podcast-grid">
@@ -260,8 +232,8 @@
         <h4>ፈጣን ሊንኮች</h4>
         <ul>
           <li><a href="#home">መነሻ</a></li>
-          <li><a href="#news">ዜናዎች</a></li>
-          <li><a href="#schedule">የፕሮግራም መርሐ-ግብር</a></li>
+          <li><a href="#breaking-news">ዜናዎች</a></li>
+          <li><a href="#live">ቀጥታ ስርጭት</a></li>
           <li><a href="#podcasts">ፖድካስት</a></li>
         </ul>
       </div>
