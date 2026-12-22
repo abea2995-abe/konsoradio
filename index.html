@@ -1,13 +1,411 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="robots" content="noindex">
-    <title>Konso Radio Content Manager</title>
-  </head>
-  <body>
-    <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
-    <script src="https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js"></script>
-  </body>
+<!DOCTYPE html>
+<html lang="am">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="ኮንሶ ሬዲዮ ብሮድካስቲንግ — ቀጥታ ስርጭት፣ ዜና፣ ፕሮግራም እና ፖድካስት ከካራት፣ ኮንሶ። Konso Radio Broadcasting." data-i18n-meta="pageDescription">
+  <title data-i18n="pageTitle">ኮንሶ ሬዲዮ ብሮድካስቲንግ | Konso Radio Broadcasting</title>
+  <meta name="theme-color" content="#143d2b">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23143d2b'/%3E%3Ccircle cx='32' cy='42' r='4' fill='%23e4b15a'/%3E%3Cpath d='M22 34a14 14 0 0 1 20 0' fill='none' stroke='%23e4b15a' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M16 27a22 22 0 0 1 32 0' fill='none' stroke='%23e4b15a' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+  <!-- Google Fonts for Amharic (Noto Sans Ethiopic) & Latin (Inter) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans+Ethiopic:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Main Header & Navigation -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-left">
+        <a href="#home" class="brand-logo">ኮሬብ</a>
+        <div class="lang-switcher" role="group" aria-label="Choose language" data-i18n-aria="languageGroup">
+          <button type="button" class="lang-btn active" data-lang="am" aria-label="Amharic" data-i18n-aria="langAmLabel" aria-pressed="true">AM</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-label="English" data-i18n-aria="langEnLabel" aria-pressed="false">EN</button>
+        </div>
+      </div>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        aria-label="ሜኑ ክፈት"
+        data-i18n-aria="menuOpen"
+        aria-expanded="false"
+        aria-controls="mainNav"
+      >
+        ☰
+      </button>
+
+      <nav id="mainNav" class="nav-links" aria-label="ዋና ሜኑ" data-i18n-aria="mainNavigation">
+        <a href="#home" data-i18n="navHome">መነሻ</a>
+        <a href="#live" data-i18n="navLive">ቀጥታ ስርጭት</a>
+        <a href="#breaking-news" data-i18n="navNews">ዜናዎች</a>
+        <a href="#podcasts" data-i18n="navPodcast">ፕሮግራሞች</a>
+        <a href="#about" data-i18n="navAbout">ስለእኛ</a>
+        <a href="#contact" data-i18n="navContact">ያግኙን</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section: Featured News (65%) + On Air Now (35%) -->
+  <section class="hero-section" id="home">
+    <div class="container hero-grid hero-grid-featured">
+      <!-- Featured News -->
+      <article class="hero-news">
+        <img src="konso.jpg" alt="Konso Radio Broadcasting studio logo" data-i18n-alt="heroImageAlt" width="640" height="640">
+        <div class="hero-overlay">
+          <span class="badge breaking" data-i18n="badgeBreaking">ኮሬብ</span>
+          <h2 data-i18n="heroNewsTitle">እንኳን ወደ Konso Radio Broadcasting በሰላም መጡ!</h2>
+          <p data-i18n="heroNewsDesc">ይህ ድረ-ገጽ በኮንሶ ዙሪያ የሚገኙ ወቅታዊ ዜናዎችን፣ የአስተዳደር እና የልማት ሪፖርቶችን፣ ማህበረሰብ ተኮር ዘገባዎችን እንዲሁም የኮንሶን ድንቅ ባህል፣ ታሪክ እና መልክዓምድር የሚያስተዋውቁ ይዘቶችን በጥራት የሚያቀርብ የዲጂታል ሚዲያ መድረክ ነው። ወቅታዊ መረጃዎች በፍጥነት እንዲደርስዎ follow በማድረግ ቤተሰብ ይሁኑ!</p>
+          
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- Latest News Grid -->
+  <section class="section news-section" id="breaking-news">
+    <div class="container">
+      <div class="section-header">
+        <h2 data-i18n="latestNewsTitle">ትኩስ ዜናዎች</h2>
+        <a href="#news-archive" class="view-all" data-i18n="archiveLink">የቆዩ ዜናዎች / ማህደር</a>
+      </div>
+
+      <div class="news-category-filter" role="tablist" aria-label="የዜና ምድቦች" data-i18n-aria="categoryFilterAria">
+        <button type="button" class="news-category-tab active" role="tab" aria-selected="true" aria-pressed="true" data-category="ሁሉም ዜናዎች" data-i18n="categoryAll">ሁሉም ዜናዎች</button>
+        <button type="button" class="news-category-tab" role="tab" aria-selected="false" aria-pressed="false" data-category="ማህበረሰብ" data-i18n="categoryCommunity">ማህበረሰብ</button>
+        <button type="button" class="news-category-tab" role="tab" aria-selected="false" aria-pressed="false" data-category="ትምህርት" data-i18n="categoryEducation">ትምህርት</button>
+        <button type="button" class="news-category-tab" role="tab" aria-selected="false" aria-pressed="false" data-category="ግብርና" data-i18n="categoryAgriculture">ግብርና</button>
+        <button type="button" class="news-category-tab" role="tab" aria-selected="false" aria-pressed="false" data-category="ጤና" data-i18n="categoryHealth">ጤና</button>
+        <button type="button" class="news-category-tab" role="tab" aria-selected="false" aria-pressed="false" data-category="ባህል" data-i18n="categoryCulture">ባህል</button>
+      </div>
+
+      <div class="news-category-empty" id="newsCategoryEmpty" hidden>
+        <p>አሁን ለዚህ ምድብ የሚዛመድ ዜና አልተገኘም።</p>
+        <button type="button" id="resetNewsCategory">ወደ ሁሉም ዜናዎች ይመለሱ</button>
+      </div>
+      
+      <div class="news-grid" id="breakingNewsGrid">
+        <article class="news-card" data-date="2026-12-21" data-category="ማህበረሰብ">
+          <div class="news-img">
+            <img src="electric.jpg" alt="የኤሌክትሪክ መስመርና የኢትዮጵያ ኤሌክትሪክ መልሶ ግንባታ ሥራ">
+             <span class="tag tag-gold">ኢትዮ ኤሌክትሪክ</span>
+          </div>
+          <div class="news-body">
+            <span class="news-date"><i class="fa-regular fa-calendar"></i> ታህሳስ 12, 2019</span>
+            <h3>📍 የኤሌክትሪክ መሰረተ ልማት መልሶ ግንባታና አቅም ማሻሻያ ፕሮጀክት‼️</h3>
+            <p>➡️ የፕራይም አንድ (PRIME-1) መልሶ ግንባታና አቅም ማሻሻያ ፕሮጀክት በሁለት ፌዝ ተከፍሎ የሚከናወን ሲሆን በመጀመሪያው ምዕራፍ 34 ከተሞች፤ በሁለተኛው ምዕራፍ ደግሞ 38 ከተሞችን ያካተተ ነው።</p>
+            <p>👉 የፕሮጀክቱ የኤሌክትሪክ መሰረተ ልማት መልሶ ግንባታና አቅም ማሻሻያ ሥራ በ9 ከተሞች የሚተገበር ሲሆን ጋምቤላ፣ አርባምንጭ፣ ኮንሶ፣ ይርጋጨፌ፣ ወልቂጤ፣ ቡታጅራ፣ ወራቤ፣ አላባ እና ዱራሜን ያካትታል።</p>
+            <p>✅ የፕሮጀክቱ ስያሜ፦ ፕራይም አንድ (PRIME-1) ምዕራፍ 1 (ሎት 3)።</p>
+            <p>1️⃣ ፕሮጀክቱን የሚያከናውነው ካምፓኒ፦ አልፋ ቲ ኤንድ ዲ የተሰኘ የህንድ ኩባንያ።</p>
+            <p>📍 የገንዘብ ምንጭ፦ 33 ሚሊየን ዶላር (በዓለም ባንክ ብድርና በኢትዮጵያ መንግሥት የሚሸፈን)።</p>
+            <p>🪏 የሚጠናቀቅበት ጊዜ፦ በ24 ወራት ውስጥ።</p>
+            <p>✅ የሚከናወኑ የመሰረተ ልማት መልሶ ግንባታ ሥራዎች፦ 410 ትራንስፎርመሮች እና 565 ኪ.ሜ የመካከለኛ መስመሮች ማሻሻያ።</p>
+            <p>👉 ሊመጣ የሚችል ለውጥ፦ የኃይል ማሰራጫ አቅምን ከ50 በመቶ በላይ ማሳደግ።</p>
+            <p>🎯 ተደራሽነት፦ ከከተሞቹ በ2 ኪ.ሜ ርቀት ላይ የሚገኙ ነዋሪዎችን የኤሌክትሪክ ተጠቃሚ ማድረግ።</p>
+          </div>
+        </article>
+
+        <article class="news-card" data-date="2026-12-07" data-category="ግብርና" data-archive-fallback>
+            <div class="news-img">
+                <img src="agriculture.jpg" alt="የኮንሶ ግብርና እና እርሻ">
+                <span class="tag tag-gold">ግብርና</span>
+              </div>
+          <div class="news-body">
+            <span class="news-date"><i class="fa-regular fa-calendar"></i> ህዳር 28 , 2019</span>
+            <h3>በመስክ ምልከታ የታጀበ የአስፈጻሚ ተቋማት ግምገማ ስርዓት በመሬት ላይ በተጨባጭ የህዝብ ተጠቃሚነትን ለማረጋገጥ ወሳኝነት አለው:-የተከበሩ አቶ ተስፋዬ ታክቶ</h3>
+            <p>በዞኑ ምክር ቤት ምክትል አፈ ጉባኤ የተከበሩ አቶ ተስፋዬ ታክቶ የተመሩት የቋሚ ኮሚቴዎች ልዑክ የዞኑ ምክር ቤት የ2019 በጀት ዓመት የ1ኛ ሩብ ዓመት የአስፈጻሚ ተቋማት ግምገማ በመስክ ምልከታ መገምገም ጀመረ፣
+                የመስክ ግምገማ ልዑክ በካራት ዙሪያ ወረዳ የተለያዩ አካባቢዎችን በመዘዋወር ምልከታ ያደረገ ሲሆን የደልበና መስኖ ፕሮጀክት፣የኦሽኮ ተፈናቃዮች መልሶ ለማቋቋም የተሠሩ ቤቶች፣በደልበና ወንዝ ዳር የሽንኩርት ምርት፣የአኬታ ዶሮ እርባታ እና መኖ አቅርቦት ህብረት ስራ ዩኒየንን በመስክ ምልከታ ገምግሟል።
+                የዞኑ ምክር ቤቱ ምክትል አፈ ጉባኤ የተከበሩ አቶ ተስፋዬ ታክቶ እንደገለጹት በመስክ ምልከታ የታጀበ የግምገማ ስርዓት በመሬት ላይ በተጨባጭ የህዝብ ተጠቃሚነትን ለማረጋገጥ ወሳኝነት አለው ሲሉ ገልጸዋል።
+                የዞኑ ምክር ቤት የመስክ ግምገማ ልዑክ በደልበና መስኖ ላይ የተደቀነው አደጋ ፈጣን ምላሽ የሚሻና ፕሮጀክቱን የያዙ አጋር ድርጅቶች በፍጥነት ጥገና በማድረግ አርሶ አደሩን የመስኖ ተጠቃሚ ማድረግ እንደሚጠበቅባቸው አስተያየት ሰጥተዋል።
+                ይህ መስኖ የህዝባችን ትልቅ ሀብት ነው ያሉት የመስክ ግምገማ ልዑካኑ፤በመስኖው ላይ የተደቀነው አደጋ የበለጠ ሳይሰፋ የዘርፉ ባለሙያዎች በአፋጣኝ ጥናቶችን ማድረግና ችግሩን ቶሎ መፍታት እንደሚያስፈልግና የግንባታ ስራ ጥራት ከፍተኛ የክትትል ስራ እንደሚሻም ጠቁመዋል።
+                ህዝቡ ሠላሙን በመጠበቅና አንድነቱን በማጠናከር በልማት ስራዎች መትጋትና የኑሮ ደረጃን በማሻሻል ላይ ትኩረት ማድረግ እንደሚጠበቅበት የልዑካኑ አባላት አስተያየታቸውን ሰጥተዋል።
+                የደልበና ወንዝ ዳር የሽንኩርት ምርት ምልከታ የተደረገ ሲሆን በግብርናው ዘርፍ ምርትና ምርታማነትን ከመጨመር እና ከስራ ዕድል ፈጠራ ረገድ አበረታች ውጤቶች እየተመዘገቡ መሆኑን ልዑካኑ ገልጿል።
+                አርሶ አደሩ ያሉ የውሃ አማራጮችን በመጠቀም በተለይ ለወንዝ ዳርቻ ምርት ልዩ ትኩርት በመስጠት የኑሮ ደረጃን ለማሻሻል፣በምግብ ዋስትና ራስን ለመቻልና ከተረጂነት ወደ ምርታማነት በሚደረገው ጉዞ ውስጥ የራሱን አስተዋጽኦ ማድረግ እንደሚኖርበት አመላክቷል።
+                የሚደራጁ የህብረት ስራ ማህበራት ወጤታማ ለመሆን የሚከናወኑ ተግባራት ላይ መሠረታዊ ተቋማዊ አሠራሮች መትከልና የኦዲት ስርዓትን በማጠናከርና ህብረት ስራዎች የተቋቋሙበት ግብ ማሳካት ይገባቸዋል ብለዋል።
+                በሁሉም ዘርፍ ውጤታማ ለመሆን የእያንዳንዱ ባለድርሻ ተቋማት ባለሙያዎች የሙያ እገዛ በማድረግ መረባረብ እንደሚኖርባቸው አሳስበዋል።
+                በመርሃግብሩ የምክር ቤቱ ምክትል አፈ ጉባኤ የተከበሩ አቶ ተስፋዬ ታክቶ፣የሶስቱ ዘርፎች ቋሚ ኮሚቴ ሰብሳቢዎች፣ተመላላሽ ቋሚ ኮሚቴዎች፣የምክር ቤት ጽ/ቤት ኃላፊ አቶ ካርሾ ገደኖ እና ሌሎችም እየተሳተፉ ሲሆን የመስክ ግምገማ መርሃግብሩ በነገው ዕለትም እንደሚቀጥል ከምክር ቤቱ የተገኘ መረጃ ያስረዳል። </p>
+          </div>
+        </article>
+
+        <article class="news-card" data-date="2026-12-11" data-category="ባህል" data-archive-fallback>
+            <div class="news-img">
+                <img src="culture.jpg" alt="የኮንሶ ባህልና ቱርዝም">
+                <span class="tag tag-gold">ባህልና ቱርዝም</span>
+              </div>
+          <div class="news-body">
+            <span class="news-date"><i class="fa-regular fa-calendar"></i> ታኅሣሥ 2, 2019</span>
+            <h3>የዩኔስኮ ተወካዮች፣ አምባሳደሮችና ዲፕሎማቶች የጋሞሌ አምባ መንደርን ጎበኙ</h3>
+            <p>የዩኔስኮ ተወካዮች፣ የተለያዩ ሀገራት አምባሳደሮችና ዲፕሎማቶች በዩኔስኮ የዓለም ቅርስነት የተመዘገቡትን የኮንሶ አምባ መንደሮች ለመጎብኘት ባደረጉት ጉዞ የጋሞሌ አምባ መንደርን ጎብኝተዋል።
+                የደቡብ ኢትዮጵያ ክልል ቱሪዝም ቢሮ ኃላፊ ዶ/ር ዝናቡ ወልዴ እንደገለጹት፣ ጉብኝቱ በክልሉ የሚገኙና በዩኔስኮ የተመዘገቡ የቱሪዝም ሀብቶችን ለዓለም ማስተዋወቅ ያለመ ነው።
+                ዶ/ር ዝናቡ አክለውም፣ በቱሪዝም ዘርፍ ላይ በሀገር ደረጃ ከፍተኛ ትኩረት ተሰጥቶ እየተሠራ መሆኑን ጠቁመው፣ ዘርፉ የገቢ ምንጮችን ከማስፋት ባለፈ የማህበረሰብ እሴቶችን ለማጠናከር፣ የሥራ ዕድል ለመፍጠር፣ ባህላዊ እሴቶችንና አገር በቀል የአስተዳደር ሥርዓቶችን ለማስተዋወቅ እንዲሁም የግብርና ሥራዎችን ለማዘመን ከፍተኛ አስተዋጽኦ እያበረከተ መሆኑን አብራርተዋል።
+                የኮንሶ ማህበረሰብ ያዳበረው የመሬት አያያዝና የእርከን ሥራ ጥበብ ለዓለም ተሞክሮ ሊሆን የሚችል እውቀት መሆኑን ያነሱት ዶ/ር ዝናቡ፣ የአካባቢውን ባህላዊ ምግቦችና ሌሎች የቱሪዝም መስህቦችን ለማስተዋወቅ እንዲሁም የቱሪስት መዳረሻዎችን በአግባቡ ለመጠቀም የመሠረተ ልማት ዝርጋታ አስፈላጊ መሆኑን ገልጸዋል።
+                የኮንሶ ማህበረሰብ ለረጅም ዘመናት ያዳበረው አገር በቀል የአፈርና ውሃ ጥበቃ እውቀት፣ ታታሪነቱና ከተፈጥሮ ጋር ተስማምቶ የመኖር ባህሉ የአካባቢው ትልቅ የቱሪዝምና የባህል ሀብት መሆኑ በጉብኝቱ ወቅት ተገልጿል።
+                በጉብኝቱ ወቅትም የኮንሶ ባህላዊ ምግብ የሆነው ሞሪንጋ፣ የእርከን ሥራ ጥበብ፣ የማህበረሰቡ ባህላዊ መሰብሰቢያ ሞራ፣ እንዲሁም የኮንሶ ሕዝብ ወጎችና ባህላዊ እሴቶች በተመለከተ ለልዑካኑ ሰፊ ገለጻ ተደርጎላቸዋል።
+                ጉብኝቱ የኮንሶን ታሪካዊና ባህላዊ ቅርሶች፣ አገር በቀል እውቀቶችና የቱሪዝም አቅም በዓለም አቀፍ ደረጃ ለማስተዋወቅ ያለውን አስፈላጊነት ያጎላ ነው።</p>
+          </div>
+        </article>
+
+        <article class="news-card" data-date="2026-12-17" data-category="ማህበረሰብ" data-archive-fallback>
+            <div class="news-img">
+                <img src="sports.jpg" alt="የኮንሶ ዞን የወጣቶች እግር ኳስ ውድድር">
+                <span class="tag tag-earth">ስፖርት</span>
+              </div>
+          <div class="news-body">
+            <span class="news-date"><i class="fa-regular fa-calendar"></i> ታኅሣሥ 8, 2019</span>
+            <h3>በተጠባቂው የሦስተኛ ሳምንት ፍልሚያ ጉለሌ ክ/ ከተማ ኮንሶ ኒውዮርክን 1 ለ ዐ በሆነ ውጤት አሸነፈ፣</h3>
+            <p>በተጠባቂው የውድድሩ ሦስተኛ ሳምንት ጨዋታ ኮንሶ ኒውዮርክ እና ጉለሌ ክፍለ ከተማ ባደረጉት ፉክክር ጉለሌ ክፍለ ከተማ በ1 ለ 0 ውጤት ጨዋታውን ማሸነፍ ችሏል።
+                በጨዋታው ኮንሶ ኒውዮርክ በተለይም በመጀመሪያው አጋማሽ ጥሩ የጨዋታ ቁጥጥርና ከፍተኛ የፉክክር ብቃት በማሳየት ተጋጣሚውን ለመፈተን ቢችልም፣ የፈጠራቸውን የግብ ዕድሎች ወደ ግብነት መቀየር አልቻለም።
+                በአንጻሩ ጉለሌ ክፍለ ከተማ ያገኘውን የግብ ዕድል በመጠቀም የአንድ ግብ መሪነቱን ጠብቆ በመጨረስ ወሳኝ ድል ማስመዝገብ ችሏል።
+                በዚህም ኮንሶ ኒውዮርክ በሜዳ ላይ ያሳየው ብቃት ውጤት ላይ ባይታይም፣ በቀጣይ ጨዋታዎች የተሻለ ውጤት ለማስመዝገብ የሚያስችል አቅም እንዳለው አመላክቷል።
+                በእግር ኳስ የሚታየው ብቃት በውጤት ይመዘናል፤ የሚቀጥለው ጨዋታ ደግሞ አዲስ የድል ዕድል ነው!</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section archive-section" aria-label="የዜና ማህደር" data-i18n-aria="archiveAria">
+    <div class="container">
+      <details class="archive-disclosure" id="news-archive">
+        <summary>
+          <span data-i18n="archiveTitle">የቆዩ ዜናዎች / ማህደር</span>
+          <span class="archive-count" id="archiveCount"></span>
+        </summary>
+        <div class="archive-content">
+          <div class="archive-filters">
+            <label for="archiveSearch" data-i18n="archiveSearch">በዜና ውስጥ ይፈልጉ</label>
+            <input id="archiveSearch" type="search" autocomplete="off" placeholder="..." data-i18n-placeholder="archiveSearchPlaceholder">
+            <label for="archiveDate" data-i18n="archiveDate">በቀን ያጣሩ</label>
+            <input id="archiveDate" type="date">
+            <button type="button" class="archive-clear" id="archiveClear" data-i18n="archiveClear">ማጣሪያ አጽዳ</button>
+          </div>
+          <div class="news-grid archive-grid" id="archiveNewsGrid"></div>
+          <p class="archive-empty" id="archiveEmptyState" data-i18n="archiveNoResults" hidden>የሚዛመድ ዜና አልተገኘም።</p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section class="section live-section" id="live">
+    <div class="container">
+      <div class="section-header">
+        <h2 data-i18n="liveHeading">ቀጥታ ስርጭት</h2>
+      </div>
+      <aside class="on-air-card">
+        <div class="on-air-header">
+          <span class="live-dot" id="liveDot"></span>
+          <span data-i18n="onAirNow" id="liveStatusLabel">አሁን በስርጭት ላይ</span>
+        </div>
+        <div class="presenter-info">
+          <img src="presenter.jpg" alt="Konso Radio Presenter" data-i18n-alt="presenterImageAlt" width="76" height="76">
+          <div>
+            <h3 id="currentShowTitle" data-i18n="liveHeading">ቀጥታ ስርጭት </h3>
+            <p class="presenter-name"><i class="fa-solid fa-microphone"></i> <span data-i18n="presenterLabel">አቅራቢ፦</span> <span id="liveHost">አማሮ አርሳባ</span></p>
+            <p class="show-time"><i class="fa-regular fa-clock"></i> <span data-i18n="morningSchedule">02:00 - 04:00 (ጠዋት)</span></p>
+            <p class="show-time" id="liveUpdatedAt"></p>
+          </div>
+        </div>
+        <button class="hero-play-btn" id="heroPlayBtn" type="button">
+          <i class="fa-solid fa-play"></i>
+          <span data-i18n="listenLive">ቀጥታ ስርጭት ይመልከቱ</span>
+        </button>
+        <div class="up-next">
+          <small data-i18n="upNext">ቀጥሎ የሚመጣው፦</small>
+          <p><strong>04:00 - 06:00</strong> | <span data-i18n="upNextSchedule">የኮንሶ ባህልና ሙዚቃ</span></p>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Podcasts / Replays -->
+  <section class="section podcast-section" id="podcasts">
+    <div class="container">
+      <div class="section-header">
+        <h2 data-i18n="podcastsTitle">ፕሮግራሞች (ፖድካስት)</h2>
+      </div>
+
+      <div class="podcast-grid">
+        <div class="podcast-card">
+          <button class="pod-play-btn" type="button" data-pod-title="ቃለ-መጠይቅ፦ የኮንሶ ባህላዊ አስተዳደር" aria-label="Play" data-i18n-aria="podcastPlayAria">
+            <i class="fa-solid fa-play"></i>
+          </button>
+          <div>
+            <h4 data-i18n="podcast1Title">ቃለ-መጠይቅ፦ የኮንሶ ባህላዊ አስተዳደር(ኼልታ)</h4>
+            <p><i class="fa-regular fa-clock"></i> <span data-i18n="podcast1Meta">42 ደቂቃ • ፖድካስት #14</span></p>
+          </div>
+        </div>
+
+        <div class="podcast-card">
+          <button class="pod-play-btn" type="button" data-pod-title="የአርሶ አደሩ ድምጽ፦ የቡና ልማት" aria-label="Play" data-i18n-aria="podcastPlayAria">
+            <i class="fa-solid fa-play"></i>
+          </button>
+          <div>
+            <h4 data-i18n="podcast2Title">የአርሶ አደሩ ድምጽ፦ የማዳበሪያ አቅርቦት</h4>
+            <p><i class="fa-regular fa-clock"></i> <span data-i18n="podcast2Meta">28 ደቂቃ • ፖድካስት #13</span></p>
+          </div>
+        </div>
+
+        <div class="podcast-card">
+          <button class="pod-play-btn" type="button" data-pod-title="የወጣቶች ንቃት፦ የቴክኖሎጂ ስራ ፈጠራ" aria-label="Play" data-i18n-aria="podcastPlayAria">
+            <i class="fa-solid fa-play"></i>
+          </button>
+          <div>
+            <h4 data-i18n="podcast3Title">የወጣቶች ንቃት፦ የቴክኖሎጂ ስራ ፈጠራ</h4>
+            <p><i class="fa-regular fa-clock"></i> <span data-i18n="podcast3Meta">35 ደቂቃ • ፖድካስት #12</span></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Community Call to Action / Contact -->
+  <section class="community-banner" id="contact">
+    <div class="container">
+      <div class="community-inner">
+        <div>
+          <h2 data-i18n="communityTitle">አስተያየት፣ ጥቆማ ወይም የማስታወቂያ አገልግሎት ይፈልጋሉ? በTelegram እና በFacebook ቻናሎቻችን በቀጥታ ያግኑን።</h2>
+        </div>
+        <div class="community-btns">
+          <a href="https://t.me/KonsoRadioBroadcasting" class="btn btn-telegram" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-telegram" aria-hidden="true"></i> <span data-i18n="telegramContact">Telegram ያግኑን</span></a>
+          <a href="https://www.facebook.com/share/1AGyDTkDak/" class="btn btn-facebook" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook" aria-hidden="true"></i> <span data-i18n="facebookContact">Facebook ያግኑን</span></a>
+        </div>
+      </div>
+
+      <form class="contact-form" id="contactForm" aria-label="የግብረመልስ ቅጽ" data-i18n-aria="contactFormAria">
+        <div class="contact-field">
+          <label for="fullName" data-i18n="fullNameLabel">ሙሉ ስም</label>
+          <input type="text" id="fullName" name="fullName" required autocomplete="name" data-i18n-placeholder="fullNamePlaceholder">
+        </div>
+
+        <div class="contact-field">
+          <label for="email" data-i18n="emailLabel">ኢሜይል አድራሻ</label>
+          <input type="email" id="email" name="email" required autocomplete="email" data-i18n-placeholder="emailPlaceholder">
+        </div>
+
+        <div class="contact-field">
+          <label for="phone" data-i18n="phoneLabel">ስልክ ቁጥር</label>
+          <input type="tel" id="phone" name="phone" required autocomplete="tel" data-i18n-placeholder="phonePlaceholder">
+        </div>
+
+        <div class="contact-field">
+          <label for="subject" data-i18n="subjectLabel">ርዕስ</label>
+          <input type="text" id="subject" name="subject" required data-i18n-placeholder="subjectPlaceholder">
+        </div>
+
+        <div class="contact-field contact-message">
+          <label for="message" data-i18n="messageLabel">መልክት</label>
+          <textarea id="message" name="message" rows="5" required data-i18n-placeholder="messagePlaceholder"></textarea>
+        </div>
+
+        <div class="contact-submit">
+          <button type="submit" class="btn contact-submit-btn" data-i18n="submitMessage">መልክት ይላኩ</button>
+          <p class="contact-status" id="contactStatus" role="status" aria-live="polite"></p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- About Us -->
+  <section class="section about-section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <h2 data-i18n="aboutHeading">ስለእኛ</h2>
+      </div>
+
+      <div class="about-grid">
+        <article class="about-card">
+          <h3 data-i18n="visionHeading">ራዕይ፦</h3>
+          <p data-i18n="visionText">የኮንሶን ዕምቅ ባህል፣ ታሪክና ቅርስ ለዓለም ማስተዋወቅ፤ የማኅበረሰቡን ልማትና መልካም አስተዳደር በተዓማኒ መረጃ መምራት፤ እንዲሁም ከኮንሶና ከሀገሪቱ አልፎ በምሥራቅ አፍሪካ ግንባር ቀደም ተጽዕኖ ፈጣሪ የኦንላይን ሚዲያ መሆን።</p>
+        </article>
+
+        <article class="about-card">
+          <h3 data-i18n="missionHeading">ተልእኮ፦</h3>
+          <p data-i18n="missionText">የኮንሶን ማኅበረሰብ ባህል፣ ቋንቋና የሥራ ታታሪነት ለአዲሱ ትውልድና ለዓለም በዘመናዊ ዲጂታል ሚዲያ ማስተላለፍ፤ ወቅታዊና ተዓማኒ መረጃዎችን በማቅረብ የመልካም አስተዳደር ችግሮች እንዲፈቱ የሕዝብና የመንግሥት ድልድይ መሆን፤ እንዲሁም ሚዲያውን ከግልና ከፖለቲካ ወገንተኝነት ነፃ አድርጎ ለማኅበረሰቡ ዘላቂ ተጠቃሚነት ማብቃት።</p>
+        </article>
+
+        <article class="about-card">
+          <h3 data-i18n="valuesHeading">ቁልፍ እሴቶች፦</h3>
+          <p data-i18n="valuesText">እውነተኛነትና ሚዛናዊነት፣ ከግል ዝናና ጥቅም ይልቅ የማኅበረሰቡን ዘላቂ ልማት ማስቀደም፣ የሕዝብ ቅሬታዎችንና የመልካም አስተዳደር ችግሮችን በሙያዊ ሥነ-ምግባር ማጋለጥ፣ እንዲሁም ከባለሙያዎችና ከሕዝብ ጋር በትብብር መሥራት።</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3 data-i18n="footerTitle">ኮንሶ ሬዲዮ ብሮድካስቲንግ</h3>
+        <p data-i18n="footerDescription">እውነተኛነትና ሚዛናዊነት፣ ከግል ዝናና ጥቅም ይልቅ የማኅበረሰቡን ዘላቂ ልማት ማስቀደም፣ የሕዝብ ቅሬታዎችንና የመልካም አስተዳደር ችግሮችን በሙያዊ ሥነ-ምግባር ማጋለጥ፣ እንዲሁም ከባለሙያዎችና ከሕዝብ ጋር በትብብር መሥራት።</p>
+      </div>
+      <div>
+        <h4 data-i18n="quickLinks">ፈጣን ሊንኮች</h4>
+        <ul>
+          <li><a href="#home" data-i18n="navHome">መነሻ</a></li>
+          <li><a href="#breaking-news" data-i18n="navNews">ዜናዎች</a></li>
+          <li><a href="#news-archive" data-i18n="archiveFooterLink">የዜና ማህደር</a></li>
+          <li><a href="#live" data-i18n="navLive">ቀጥታ ስርጭት</a></li>
+          <li><a href="#podcasts" data-i18n="navPodcast">ፖድካስት</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="addressHeading">አድራሻ</h4>
+        <p><i class="fa-solid fa-location-dot"></i> <span data-i18n="addressText">ካራት ከተማ፣ ኮንሶ፣ ኢትዮጵያ</span></p>
+        <p><i class="fa-solid fa-phone"></i> +251 926446739</p>
+        <p><i class="fa-solid fa-envelope"></i> <a href="mailto:konsoradiobroadcasting@gmail.com">konsoradiobroadcasting@gmail.com</a></p>
+        <div class="social-links footer-social-links" role="group" aria-label="Social media links" data-i18n-aria="socialLinksAria">
+          <a href="https://www.facebook.com/share/1AGyDTkDak/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook"><i class="fa-brands fa-facebook" aria-hidden="true"></i></a>
+          <a href="https://t.me/KonsoRadioBroadcasting" target="_blank" rel="noopener noreferrer" aria-label="Telegram" title="Telegram"><i class="fa-brands fa-telegram" aria-hidden="true"></i></a>
+          <a href="https://www.youtube.com/@KonsoRadioBroadcasting" target="_blank" rel="noopener noreferrer" aria-label="YouTube" title="YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+          <a href="https://www.tiktok.com/@konso.radio.broadAmaro" target="_blank" rel="noopener noreferrer" aria-label="TikTok" title="TikTok"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p data-i18n="copyright">© 2026 ኮንሶ ሬዲዮ ብሮድካስቲንግ (Konso Radio Broadcasting). መብቱ በሕግ የተጠበቀ ነው።</p>
+    </div>
+  </footer>
+
+  <!-- Sticky Audio Player (Always at the bottom) -->
+  <div class="sticky-player" id="stickyPlayer">
+    <div class="container player-inner">
+      <div class="player-info">
+        <button class="main-play-btn" id="stickyPlayBtn" type="button" aria-label="Play or pause" data-i18n-aria="playPauseAria">
+          <i class="fa-solid fa-play"></i>
+        </button>
+        <div class="player-meta">
+          <div class="player-status">
+            <span class="live-badge" data-i18n="liveBadge">LIVE</span>
+            <span id="playerTrackTitle" data-i18n="playerTrackTitle">ኮንሶ ሬዲዮ - የቀጥታ ስርጭት</span>
+          </div>
+          <small id="playerSubtitle" data-i18n="playerSubtitle">ቀጥታ ስርጭት</small>
+        </div>
+      </div>
+
+      <div class="player-controls">
+        <button type="button" class="mute-btn" id="muteBtn" aria-label="Mute" data-i18n-aria="muteAria">
+          <i class="fa-solid fa-volume-high" id="volumeIcon"></i>
+        </button>
+        <input type="range" id="volumeSlider" class="volume-slider" min="0" max="1" step="0.05" value="0.8" aria-label="Volume" data-i18n-aria="volumeAria">
+      </div>
+    </div>
+  </div>
+
+  <!-- Hidden HTML5 Audio Element -->
+  <!-- እዚህ ጋር የራስህን የZeno.fm ወይም Icecast Stream URL አስገባ -->
+  <audio id="radioAudio" preload="none">
+    <source src="https://stream.konsoradio.fm/stream/1/" type="audio/mpeg">
+  </audio>
+
+  <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+  <script src="script.js"></script>
+</body>
 </html>
