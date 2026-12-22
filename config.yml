@@ -1,0 +1,149 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "assets"
+public_folder: "assets"
+
+collections:
+  - name: "radio-content"
+    label: "Konso Radio Content"
+    files:
+      - name: "radio-data"
+        label: "Live Broadcast and News"
+        file: "data/konso-radio.json"
+        fields:
+          - label: "Live Broadcast"
+            name: "live"
+            widget: "object"
+            fields:
+              - label: "Broadcast on air"
+                name: "status"
+                widget: "boolean"
+                default: true
+              - label: "Show title"
+                name: "title"
+                widget: "string"
+              - label: "Show title (English)"
+                name: "title_en"
+                widget: "string"
+                required: false
+              - label: "Host"
+                name: "host"
+                widget: "string"
+              - label: "Host (English)"
+                name: "host_en"
+                widget: "string"
+                required: false
+              - label: "Stream URL"
+                name: "streamUrl"
+                widget: "string"
+                required: false
+              - label: "Last updated"
+                name: "updatedAt"
+                widget: "datetime"
+                date_format: "YYYY-MM-DD"
+                time_format: "HH:mm"
+                required: false
+          - label: "Breaking News"
+            name: "breakingNews"
+            widget: "list"
+            summary: "{{fields.date}} - {{fields.title}}"
+            fields:
+              - label: "Date"
+                name: "date"
+                widget: "string"
+                pattern: ["^\\d{4}-\\d{2}-\\d{2}$", "Enter a date as YYYY-MM-DD"]
+              - label: "Title"
+                name: "title"
+                widget: "string"
+              - label: "Title (English)"
+                name: "title_en"
+                widget: "string"
+                required: false
+              - label: "Summary"
+                name: "summary"
+                widget: "text"
+              - label: "Summary (English)"
+                name: "summary_en"
+                widget: "text"
+                required: false
+              - label: "Image"
+                name: "image"
+                widget: "image"
+                required: false
+              - label: "Urgent"
+                name: "urgent"
+                widget: "boolean"
+                default: false
+              - label: "Category"
+                name: "category"
+                widget: "select"
+                required: false
+                options:
+                  - "ማህበረሰብ"
+                  - "ትምህርት"
+                  - "ግብርና"
+                  - "ጤና"
+                  - "ባህል"
+              - label: "Category (English)"
+                name: "category_en"
+                widget: "select"
+                required: false
+                options:
+                  - "Community"
+                  - "Education"
+                  - "Agriculture"
+                  - "Health"
+                  - "Culture"
+          - label: "Archived News"
+            name: "archiveNews"
+            widget: "list"
+            summary: "{{fields.date}} - {{fields.title}}"
+            fields:
+              - label: "Date"
+                name: "date"
+                widget: "string"
+                pattern: ["^\\d{4}-\\d{2}-\\d{2}$", "Enter a date as YYYY-MM-DD"]
+              - label: "Title"
+                name: "title"
+                widget: "string"
+              - label: "Title (English)"
+                name: "title_en"
+                widget: "string"
+                required: false
+              - label: "Summary"
+                name: "summary"
+                widget: "text"
+              - label: "Summary (English)"
+                name: "summary_en"
+                widget: "text"
+                required: false
+              - label: "Image"
+                name: "image"
+                widget: "image"
+                required: false
+              - label: "Urgent"
+                name: "urgent"
+                widget: "boolean"
+                default: false
+              - label: "Category"
+                name: "category"
+                widget: "select"
+                required: false
+                options:
+                  - "ማህበረሰብ"
+                  - "ትምህርት"
+                  - "ግብርና"
+                  - "ጤና"
+                  - "ባህል"
+              - label: "Category (English)"
+                name: "category_en"
+                widget: "select"
+                required: false
+                options:
+                  - "Community"
+                  - "Education"
+                  - "Agriculture"
+                  - "Health"
+                  - "Culture"
