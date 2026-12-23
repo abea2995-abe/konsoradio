@@ -2,7 +2,7 @@
 <html lang="am">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="ኮንሶ ሬዲዮ ብሮድካስቲንግ — ቀጥታ ስርጭት፣ ዜና፣ ፕሮግራም እና ፖድካስት ከካራት፣ ኮንሶ። Konso Radio Broadcasting." data-i18n-meta="pageDescription">
   <title data-i18n="pageTitle">ኮንሶ ሬዲዮ ብሮድካስቲንግ | Konso Radio Broadcasting</title>
   <meta name="theme-color" content="#143d2b">
@@ -23,7 +23,7 @@
   <header class="site-header">
     <div class="header-inner">
       <div class="header-left">
-        <a href="#home" class="brand-logo">ኮሬብ</a>
+        <a href="#home" class="brand-logo" aria-label="Konso Radio Broadcasting"><span class="brand-logo-mark">ኮሬብ</span></a>
         <div class="lang-switcher" role="group" aria-label="Choose language" data-i18n-aria="languageGroup">
           <button type="button" class="lang-btn active" data-lang="am" aria-label="Amharic" data-i18n-aria="langAmLabel" aria-pressed="true">AM</button>
           <button type="button" class="lang-btn" data-lang="en" aria-label="English" data-i18n-aria="langEnLabel" aria-pressed="false">EN</button>
@@ -57,7 +57,7 @@
     <div class="container hero-grid hero-grid-featured">
       <!-- Featured News -->
       <article class="hero-news">
-        <img src="konso.jpg" alt="Konso Radio Broadcasting studio logo" data-i18n-alt="heroImageAlt" width="640" height="640">
+        <img src="konso.jpg" alt="Konso Radio Broadcasting studio logo" data-i18n-alt="heroImageAlt" width="640" height="640" fetchpriority="high" decoding="async">
         <div class="hero-overlay">
         
           <h2 data-i18n="heroNewsTitle">እንኳን ወደ Konso Radio Broadcasting በሰላም መጡ!</h2>
@@ -94,7 +94,7 @@
       <div class="news-grid" id="breakingNewsGrid">
         <article class="news-card" data-date="2026-12-21" data-category="ማህበረሰብ">
           <div class="news-img">
-            <img src="electric.jpg" alt="የኤሌክትሪክ መስመርና የኢትዮጵያ ኤሌክትሪክ መልሶ ግንባታ ሥራ">
+            <img src="electric.jpg" alt="የኤሌክትሪክ መስመርና የኢትዮጵያ ኤሌክትሪክ መልሶ ግንባታ ሥራ" loading="lazy" decoding="async">
              <span class="tag tag-gold">ኢትዮ ኤሌክትሪክ</span>
           </div>
           <div class="news-body">
@@ -114,7 +114,7 @@
 
         <article class="news-card" data-date="2026-12-07" data-category="ግብርና" data-archive-fallback>
             <div class="news-img">
-                <img src="agriculture.jpg" alt="የኮንሶ ግብርና እና እርሻ">
+                <img src="agriculture.jpg" alt="የኮንሶ ግብርና እና እርሻ" loading="lazy" decoding="async">
                 <span class="tag tag-gold">ግብርና</span>
               </div>
           <div class="news-body">
@@ -136,7 +136,7 @@
 
         <article class="news-card" data-date="2026-12-11" data-category="ባህል" data-archive-fallback>
             <div class="news-img">
-                <img src="culture.jpg" alt="የኮንሶ ባህልና ቱርዝም">
+                <img src="culture.jpg" alt="የኮንሶ ባህልና ቱርዝም" loading="lazy" decoding="async">
                 <span class="tag tag-gold">ባህልና ቱርዝም</span>
               </div>
           <div class="news-body">
@@ -154,7 +154,7 @@
 
         <article class="news-card" data-date="2026-12-17" data-category="ማህበረሰብ" data-archive-fallback>
             <div class="news-img">
-                <img src="sports.jpg" alt="የኮንሶ ዞን የወጣቶች እግር ኳስ ውድድር">
+                <img src="sports.jpg" alt="የኮንሶ ዞን የወጣቶች እግር ኳስ ውድድር" loading="lazy" decoding="async">
                 <span class="tag tag-earth">ስፖርት</span>
               </div>
           <div class="news-body">
@@ -205,7 +205,7 @@
           <span data-i18n="onAirNow" id="liveStatusLabel">አሁን በስርጭት ላይ</span>
         </div>
         <div class="presenter-info">
-          <img src="presenter.jpg" alt="Konso Radio Presenter" data-i18n-alt="presenterImageAlt" width="76" height="76">
+          <img src="presenter.jpg" alt="Konso Radio Presenter" data-i18n-alt="presenterImageAlt" width="76" height="76" loading="lazy" decoding="async">
           <div>
             <h3 id="currentShowTitle" data-i18n="liveHeading">ቀጥታ ስርጭት </h3>
             <p class="presenter-name"><i class="fa-solid fa-microphone"></i> <span data-i18n="presenterLabel">አቅራቢ፦</span> <span id="liveHost">አማሮ አርሳባ</span></p>
