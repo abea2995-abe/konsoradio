@@ -1,0 +1,46 @@
+{
+  "live": {
+    "status": true,
+    "title": "ቀጥታ ስርጭት",
+    "title_en": "Live Broadcast",
+    "host": "አማሮ አርሳባ",
+    "host_en": "Amaro Arsaba",
+    "streamUrl": "https://stream.konsoradio.fm/stream/1/",
+    "updatedAt": "2026-12-21T00:00:00Z"
+  },
+  "breakingNews": [
+    {
+      "date": "2026-12-21",
+      "title": "📍 የኤሌክትሪክ መሰረተ ልማት መልሶ ግንባታና አቅም ማሻሻያ ፕሮጀክት‼️",
+      "title_en": "📍 Electricity Infrastructure Rehabilitation and Capacity Improvement Project",
+      "summary": "➡️ የፕራይም አንድ (PRIME-1) መልሶ ግንባታና አቅም ማሻሻያ ፕሮጀክት በሁለት ፌዝ ተከፍሎ የሚከናወን ሲሆን በመጀመሪያው ምዕራፍ 34 ከተሞች፤ በሁለተኛው ምዕራፍ ደግሞ 38 ከተሞችን ያካተተ ነው።\n\n👉 የፕሮጀክቱ የኤሌክትሪክ መሰረተ ልማት መልሶ ግንባታና አቅም ማሻሻያ ሥራ በ9 ከተሞች የሚተገበር ሲሆን ጋምቤላ፣ አርባምንጭ፣ ኮንሶ፣ ይርጋጨፌ፣ ወልቂጤ፣ ቡታጅራ፣ ወራቤ፣ አላባ እና ዱራሜን ያካትታል።\n\n✅ የፕሮጀክቱ ስያሜ፦ ፕራይም አንድ (PRIME-1) ምዕራፍ 1 (ሎት 3)።\n\n1️⃣ ፕሮጀክቱን የሚያከናውነው ካምፓኒ፦ አልፋ ቲ ኤንድ ዲ የተሰኘ የህንድ ኩባንያ።\n\n📍 የገንዘብ ምንጭ፦ 33 ሚሊየን ዶላር (በዓለም ባንክ ብድርና በኢትዮጵያ መንግሥት የሚሸፈን)።\n\n🪏 የሚጠናቀቅበት ጊዜ፦ በ24 ወራት ውስጥ።\n\n✅ የሚከናወኑ የመሰረተ ልማት መልሶ ግንባታ ሥራዎች፦ 410 ትራንስፎርመሮች እና 565 ኪ.ሜ የመካከለኛ መስመሮች ማሻሻያ።\n\n👉 ሊመጣ የሚችል ለውጥ፦ የኃይል ማሰራጫ አቅምን ከ50 በመቶ በላይ ማሳደግ።\n\n🎯 ተደራሽነት፦ ከከተሞቹ በ2 ኪ.ሜ ርቀት ላይ የሚገኙ ነዋሪዎችን የኤሌክትሪክ ተጠቃሚ ማድረግ።",
+      "image": "assets/electric.jpg",
+      "urgent": true,
+      "category": "ማህበረሰብ",
+      "category_en": "Community",
+      "summary_en": "A two-phase rehabilitation and capacity improvement project is expanding electricity infrastructure across nine cities, including Konso, to improve access and distribution capacity."
+    }
+  ],
+  "archiveNews": [
+    {
+      "date": "2026-12-17",
+      "title": "በተጠባቂው የሦስተኛ ሳምንት ፍልሚያ ጉለሌ ክ/ ከተማ ኮንሶ ኒውዮርክን 1 ለ ዐ በሆነ ውጤት አሸነፈ፣",
+      "title_en": "Gulele City defeated Konso New York 1–0 in the reserve league’s third week",
+      "summary": "በተጠባቂው የውድድሩ ሦስተኛ ሳምንት ጨዋታ ኮንሶ ኒውዮርክ እና ጉለሌ ክፍለ ከተማ ባደረጉት ፉክክር ጉለሌ ክፍለ ከተማ በ1 ለ 0 ውጤት ጨዋታውን ማሸነፍ ችሏል።\n\nበጨዋታው ኮንሶ ኒውዮርክ በተለይም በመጀመሪያው አጋማሽ ጥሩ የጨዋታ ቁጥጥርና ከፍተኛ የፉክክር ብቃት በማሳየት ተጋጣሚውን ለመፈተን ቢችልም፣ የፈጠራቸውን የግብ ዕድሎች ወደ ግብነት መቀየር አልቻለም።\n\nበአንጻሩ ጉለሌ ክፍለ ከተማ ያገኘውን የግብ ዕድል በመጠቀም የአንድ ግብ መሪነቱን ጠብቆ በመጨረስ ወሳኝ ድል ማስመዝገብ ችሏል።\n\nበዚህም ኮንሶ ኒውዮርክ በሜዳ ላይ ያሳየው ብቃት ውጤት ላይ ባይታይም፣ በቀጣይ ጨዋታዎች የተሻለ ውጤት ለማስመዝገብ የሚያስችል አቅም እንዳለው አመላክቷል።\n\nበእግር ኳስ የሚታየው ብቃት በውጤት ይመዘናል፤ የሚቀጥለው ጨዋታ ደግሞ አዲስ የድል ዕድል ነው!",
+      "image": "assets/sports.jpg",
+      "urgent": false,
+      "category": "ማህበረሰብ",
+      "category_en": "Community",
+      "summary_en": "Gulele City secured a 1–0 victory over Konso New York, making effective use of its goal opportunity and protecting the result through the final whistle."
+    },
+    {
+      "date": "2026-12-11",
+      "title": "የዩኔስኮ ተወካዮች፣ አምባሳደሮችና ዲፕሎማቶች የጋሞሌ አምባ መንደርን ጎበኙ",
+      "title_en": "UNESCO representatives, ambassadors and diplomats visited Gamole Amba village",
+      "summary": "የዩኔስኮ ተወካዮች፣ የተለያዩ ሀገራት አምባሳደሮችና ዲፕሎማቶች በዩኔስኮ የዓለም ቅርስነት የተመዘገቡትን የኮንሶ አምባ መንደሮች ለመጎብኘት ባደረጉት ጉዞ የጋሞሌ አምባ መንደርን ጎብኝተዋል።",
+      "summary_en": "UNESCO representatives and international delegates visited Konso’s Gamole Amba village to learn about its heritage, cultural traditions and sustainable community practices.",
+      "category": "ባህል",
+      "category_en": "Culture"
+    }
+  ]
+}
