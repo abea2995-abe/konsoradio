@@ -35,7 +35,7 @@ document.addEventListener('DOMContentLoaded', () => {
       navPodcast: 'ፖድካስት',
       navAbout: 'ስለ እኛ',
       navContact: 'ያግኙን',
-      badgeBreaking: 'ዋና ዜና',
+      badgeBreaking: '',
       onAirNow: 'አሁን በስርጭት ላይ',
       listenLive: 'ቀጥታ ስርጭት ያዳምጡ',
       pauseLive: 'ስርጭቱን ያቁሙ',
@@ -876,4 +876,6 @@ document.addEventListener('DOMContentLoaded', () => {
   } catch (_) {}
   window.applyLanguage = setLanguage;
   setLanguage(savedLanguage);
+
+  // Logo motion is handled by the lightweight CSS 24-hour animation.
 });
